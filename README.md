@@ -51,4 +51,4 @@ A fully automated enterprise home lab simulating a real SMB environment:
 ---
 
 💼 Open to remote IT Support / Help Desk / System Admin opportunities
-🌍 Based in Baku, Azerbaijan — available for US & European hours
+🌍 Based in Baku, Azerbaijan
